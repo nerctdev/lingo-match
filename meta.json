@@ -1,0 +1,6 @@
+{
+  "app": "lingo-match",
+  "desc": "Global language learning word-matching game",
+  "tech": "React + Vite + Tailwind CSS",
+  "url": "https://nerct.dev/lingo-match/"
+}
